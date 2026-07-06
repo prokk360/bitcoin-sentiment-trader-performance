@@ -1,0 +1,50 @@
+{
+  "correlation_analysis": {
+    "net_pnl_sum": {
+      "pearson_r": -0.0853,
+      "pearson_p": 0.0739,
+      "spearman_r": 0.0186,
+      "spearman_p": 0.6977,
+      "n": 440
+    },
+    "win_rate_mean": {
+      "pearson_r": 0.1954,
+      "pearson_p": 0.0,
+      "spearman_r": 0.2173,
+      "spearman_p": 0.0,
+      "n": 440
+    },
+    "volume_sum": {
+      "pearson_r": -0.261,
+      "pearson_p": 0.0,
+      "spearman_r": -0.0901,
+      "spearman_p": 0.0591,
+      "n": 440
+    }
+  },
+  "hypothesis_tests": {
+    "kruskal_wallis_win_rate_by_sentiment": {
+      "H": 9.7491,
+      "p_value": 0.044872,
+      "significant_at_0.05": true
+    },
+    "kruskal_wallis_net_pnl_by_sentiment": {
+      "H": 10.2878,
+      "p_value": 0.03585,
+      "significant_at_0.05": true
+    },
+    "mannwhitney_extreme_fear_vs_extreme_greed_pnl": {
+      "U": 27747.0,
+      "p_value": 0.149473,
+      "significant_at_0.05": false,
+      "median_extreme_fear": 439.17,
+      "median_extreme_greed": 756.45
+    },
+    "chi_square_profitable_day_vs_sentiment": {
+      "chi2": 7.2828,
+      "dof": 4,
+      "p_value": 0.121675,
+      "significant_at_0.05": false
+    }
+  }
+}

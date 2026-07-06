@@ -1,0 +1,8 @@
+data_quality_note
+"fear_greed_index: final shape (2644, 4), date range 2018-02-01 to 2025-05-02."
+historical_data: 43 rows have size_usd <= 0; 100% of these are legitimate 'Spot Dust Conversion' events.
+"historical_data: final shape (211224, 20), 32 unique accounts, 246 unique symbols, date range 2023-05-01 to 2025-05-01."
+"outliers: 23426 trades (11.09%) flagged as extreme on trade size (kept in dataset, tagged via 'size_outlier' column)."
+"outliers: 40078 trades (18.97%) flagged as extreme on realized PnL (kept in dataset, tagged via 'pnl_outlier' column)."
+merge: 6 trades (0.00%) have no matching sentiment reading for their trade date and were dropped from sentiment-based analysis.
+"merge: final merged dataset shape (211218, 24)."
