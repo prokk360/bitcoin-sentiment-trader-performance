@@ -173,7 +173,3 @@ Full statistical output (correlations, hypothesis tests, profitability metrics) 
 - Model per-account fixed effects (mixed-effects regression) to separate account skill from sentiment regime.
 - Expand the account sample beyond 32 addresses to test whether the behavioral findings generalize.
 - Add a lightweight interactive dashboard (Streamlit/Plotly Dash) on top of `outputs/tables/` for non-technical stakeholders.
-
-## License
-
-This project is provided for educational and portfolio purposes. See [`LICENSE`](LICENSE) for details.
